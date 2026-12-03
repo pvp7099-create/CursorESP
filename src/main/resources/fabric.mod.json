@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "cursoresp",
+  "version": "${version}",
+  "name": "CursorESP",
+  "description": "Draws a customizable ESP outline around the entity under your crosshair.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.cursoresp.CursorESPClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
